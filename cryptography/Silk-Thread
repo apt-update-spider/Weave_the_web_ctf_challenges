@@ -1,0 +1,6 @@
+Description: "A spider left a message tied in a knot. It's wrapped once, then scrambled with a single secret byte."
+
+eXprUVIaWHVeQhl1WVobThlYdV0ZSFc=
+
+Solve: From Base64, then XOR Brute Force (look for SPA{). The key is 2a.
+Flag: SPA{x0r_th3_sp1d3r_w3b}

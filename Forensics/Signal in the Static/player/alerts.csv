@@ -1,0 +1,11 @@
+AlertID,Time,Severity,Rule,SourceIP,User,Details
+A-101,2026-12-06 01:00,High,Large data transfer,10.0.0.5,svc_backup,40 GB sent to 10.0.0.9
+A-102,2026-12-06 08:12,Low,Failed login,10.0.0.34,apatel,1 failure then success
+A-103,2026-12-06 09:00,High,Port scan,10.0.0.200,-,Scan of 10.0.0.0/24
+A-104,2026-12-06 09:30,Medium,PowerShell executed,10.0.0.10,itadmin,Script inventory.ps1
+A-105,2026-12-06 10:05,Medium,Account locked,10.0.0.52,mlee,5 failures from own workstation; no success
+A-106,2026-12-06 11:20,Low,USB device inserted,10.0.0.21,jsmith,Company-issued encrypted USB
+A-107,2026-12-06 03:14,Medium,Login after multiple failures,203.0.113.77,rkumar,30 failures then success on VPN
+A-108,2026-12-06 12:00,High,Antivirus detection,10.0.0.41,dwong,EICAR test file quarantined
+A-109,2026-12-06 13:45,Medium,New admin account,10.0.0.10,itadmin,Account helpdesk2 created under ticket CHG-2041
+A-110,2026-12-06 14:30,Low,Blocked website,10.0.0.34,apatel,Gambling site blocked by proxy

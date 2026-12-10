@@ -1,0 +1,4 @@
+To: all staff
+I moved the sensitive stuff out of sight. A normal listing will not
+show it anymore, so we should be safe.
+- admin

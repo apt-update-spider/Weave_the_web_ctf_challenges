@@ -1,0 +1,8 @@
+ Zigzag Web (Easy-Medium, CyberChef)
+
+Description: "My thread goes up and down across three strands before I wrap it up in 32 pieces."
+
+KN5DI2DEGRIHWML2M52HENC7OJYECZ27GN2H2===
+
+Solve: From Base32, then Rail Fence Cipher Decode with key 3 and offset 0.
+Flag: SPA{z1gz4g_thr34d_tr4p}

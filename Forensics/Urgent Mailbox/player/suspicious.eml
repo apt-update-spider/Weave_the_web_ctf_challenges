@@ -1,0 +1,22 @@
+Return-Path: <bounce@mailer.example.net>
+Received: from mailer.example.net (mailer.example.net [203.0.113.45])
+	by mx.college.example.com with ESMTP; Mon, 07 Dec 2026 08:14:22 +0000
+Authentication-Results: mx.college.example.com;
+	spf=fail smtp.mailfrom=mailer.example.net;
+	dkim=none;
+	dmarc=fail header.from=college.example.com
+From: "College IT Helpdesk" <helpdesk@college.example.com>
+Reply-To: it-support@c0llege.example.net
+To: student@college.example.com
+Subject: URGENT: Your mailbox will be deleted in 24 hours
+Date: Mon, 07 Dec 2026 08:14:20 +0000
+Message-ID: <20261207081420.4411@mailer.example.net>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<p>Dear Student,</p>
+<p>Your mailbox is full. Verify your account within <b>24 hours</b> or it will be deleted.</p>
+<p><a href="http://c0llege.example.net/verify?user=student">https://portal.college.example.com/verify</a></p>
+<p>IT Helpdesk</p>
+</body></html>

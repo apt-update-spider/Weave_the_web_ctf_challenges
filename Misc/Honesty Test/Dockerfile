@@ -1,0 +1,6 @@
+FROM python:3.12-alpine
+ENV PYTHONUNBUFFERED=1
+WORKDIR /app
+COPY server.py .
+EXPOSE 2323
+CMD ["python", "server.py"]

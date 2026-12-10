@@ -1,0 +1,2 @@
+Welcome to the public file server.
+Shared documents are in the pub folder.

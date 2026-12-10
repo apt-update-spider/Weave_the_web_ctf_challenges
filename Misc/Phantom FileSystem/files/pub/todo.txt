@@ -1,0 +1,3 @@
+[x] set up the file server
+[x] tidy the public folder
+[ ] disable anonymous login

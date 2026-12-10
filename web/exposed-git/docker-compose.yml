@@ -1,0 +1,10 @@
+services:
+  exposed-git:
+    build:
+      context: .
+      args:
+        FLAG: "SPA{g1t_n3v3r_f0rg3ts}"
+    restart: unless-stopped
+    # CTFd already uses host ports 80, 443, 8000 and 3000.
+    ports:
+      - "9100:80"

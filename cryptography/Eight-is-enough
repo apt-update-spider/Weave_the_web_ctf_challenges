@@ -1,0 +1,29 @@
+Everyone assumes I'm one of them, but I never was. I keep my count of steps in a number that looks like infinity standing upright, not the six you'd expect from the crowd I'm always blamed with.
+
+I don't chase, I don't buzz, and I don't sting. I'm famous for my work, but I'm never paid for it. I spin it by night, you walk through it by morning, and you curse at me for it.
+
+I hold the key to my own secret, and it's the same word you'd use to search for anything on the internet's most famous "World Wide ___". Once you've opened my message, my number will turn the rest of the scramble back into something readable.
+
+Some say I'm a pest, and others say I'm a hero in a red and blue suit. I only leave one word behind, and I leave it in pieces:
+
+474c547b676c2177736e5f7040675f645866417d
+
+I'm easy to find if you look at the end of the message. So tell me: who am I?
+
+
+
+│         Step          │                     Result                      │
+├───────────────────────┼─────────────────────────────────────────────────┤
+│ Challenge string      │ 474c547b676c2177736e5f7040675f645866417d        │
+├───────────────────────┼─────────────────────────────────────────────────┤
+│ From Hex (delimiter   │ GLT{gl!wsn_p@g_dXfA}                            │
+│  Auto)                │                                                 │
+├───────────────────────┼─────────────────────────────────────────────────┤
+│ Vigenère Decode, key  │ KHS{kh!vwj_o@k_zWjW}                            │
+│ web                   │                                                 │
+├───────────────────────┼─────────────────────────────────────────────────┤
+│ ROT13, amount 8       │ SPA{sp!der_w@s_hErE}                            │
+│ (letters only)        │                                                 │
+├───────────────────────┼─────────────────────────────────────────────────┤
+│ Answer                │ A spider                                        │
+└───────────────────────┴─────────────────────────────────────────────────┘

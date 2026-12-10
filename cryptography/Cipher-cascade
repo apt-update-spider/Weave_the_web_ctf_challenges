@@ -1,0 +1,25 @@
+
+Description:
+"A spider wove its secret in four layers. The outside is backwards, the middle is wrapped twice, and the heart is shifted by half the alphabet. Unwind it."
+
+Challenge string:
+=Q2NxYTMzMjN2YjZ1YmNzMTY2I2NlRzM0YDN
+
+Flag: SPA{w3b_sp1n}
+
+---
+
+Solve
+
+┌──────┬────────────────────────────┬──────────────────────────────────────┐
+│ Step │         Operation          │                Result                │
+├──────┼────────────────────────────┼──────────────────────────────────────┤
+│ 1    │ Reverse (by character)     │ NDY0MzRlN2I2YTMzNmY1ZjY2NjMzMTYxN2Q= │
+├──────┼────────────────────────────┼──────────────────────────────────────┤
+│ 2    │ From Base64                │ 46434e7b6a336f5f666331617d           │
+├──────┼────────────────────────────┼──────────────────────────────────────┤
+│ 3    │ From Hex                   │ FCN{j3o_fc1a}                        │
+├──────┼────────────────────────────┼──────────────────────────────────────┤
+│ 4    │ ROT13 (amount 13, letters  │ SPA{w3b_sp1n}                        │
+│      │ only)                      │                                      │
+└──────┴────────────────────────────┴──────────────────────────────────────┘

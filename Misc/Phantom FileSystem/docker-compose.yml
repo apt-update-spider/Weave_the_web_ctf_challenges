@@ -1,0 +1,12 @@
+services:
+  ftp-hidden:
+    build: .
+    restart: unless-stopped
+    environment:
+      # set to the server's public IP, e.g. PUBLIC_IP=203.0.113.10
+      PUBLIC_IP: "${PUBLIC_IP:-127.0.0.1}"
+    ports:
+      - "2121:2121"
+      - "30100-30119:30100-30119"
+    mem_limit: 128m
+    pids_limit: 200

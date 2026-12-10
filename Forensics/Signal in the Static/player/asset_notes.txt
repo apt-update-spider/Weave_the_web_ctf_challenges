@@ -1,0 +1,9 @@
+SOC NOTES
+- 10.0.0.5   Backup server. Runs nightly at 01:00 to storage 10.0.0.9.
+- 10.0.0.10  IT admin workstation. inventory.ps1 runs daily at 09:30.
+- 10.0.0.200 Authorised vulnerability scanner. Scans Sundays at 09:00.
+- 10.0.0.52  mlee's workstation.
+- CHG-2041   Approved: create helpdesk2 account on 2026-12-06.
+- User rkumar works 09:00-17:00 in the office and has never used the VPN.
+- EICAR is a harmless file used to test antivirus.
+- 2026-12-06 is a Sunday.
